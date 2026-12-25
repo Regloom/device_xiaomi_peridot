@@ -84,8 +84,8 @@ if [ -d /proc/sys/walt ]; then
 	echo 1 > /sys/devices/system/cpu/cpu7/core_ctl/enable
 
 	# Setting b.L scheduler parameters
-	echo 65 75 > /proc/sys/walt/sched_downmigrate
-	echo 71 85 > /proc/sys/walt/sched_upmigrate
+	echo 65 85 > /proc/sys/walt/sched_downmigrate
+	echo 71 95 > /proc/sys/walt/sched_upmigrate
 	echo 85 > /proc/sys/walt/sched_group_downmigrate
 	echo 100 > /proc/sys/walt/sched_group_upmigrate
 	echo 1 > /proc/sys/walt/sched_walt_rotate_big_tasks
@@ -93,9 +93,9 @@ if [ -d /proc/sys/walt ]; then
 	echo 35 > /proc/sys/walt/sched_min_task_util_for_colocation
 	echo 20000000 > /proc/sys/walt/sched_coloc_downmigrate_ns
 	echo 0 > /proc/sys/walt/sched_coloc_busy_hysteresis_enable_cpus
-	echo 8500000 8500000 8500000 5000000 5000000 5000000 5000000 2000000 > /proc/sys/walt/sched_util_busy_hyst_cpu_ns
+	echo 5000000 5000000 5000000 5000000 5000000 5000000 5000000 2000000 > /proc/sys/walt/sched_util_busy_hyst_cpu_ns
 	echo 255 > /proc/sys/walt/sched_util_busy_hysteresis_enable_cpus
-	echo 1 1 1 15 15 15 15 15 > /proc/sys/walt/sched_util_busy_hyst_cpu_util
+	echo 10 10 10 15 15 15 15 15 > /proc/sys/walt/sched_util_busy_hyst_cpu_util
 	echo 40 > /proc/sys/walt/sched_cluster_util_thres_pct
 	echo 30 > /proc/sys/walt/sched_idle_enough
 	echo 10 > /proc/sys/walt/sched_ed_boost
@@ -128,19 +128,19 @@ if [ -d /proc/sys/walt ]; then
 	echo 0 > /proc/sys/walt/sched_boost
 
 	# configure input boost settings
-	echo 1113600 0 0 0 0 0 0 0 > /proc/sys/walt/input_boost/input_boost_freq
-	echo 40 > /proc/sys/walt/input_boost/input_boost_ms
+	echo 902400 0 0 0 0 0 0 0 > /proc/sys/walt/input_boost/input_boost_freq
+	echo 60 > /proc/sys/walt/input_boost/input_boost_ms
 
 	echo "walt" > /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
 	echo "walt" > /sys/devices/system/cpu/cpufreq/policy3/scaling_governor
 	echo "walt" > /sys/devices/system/cpu/cpufreq/policy7/scaling_governor
 
-	echo 0 > /sys/devices/system/cpu/cpufreq/policy0/walt/down_rate_limit_us
-	echo 0 > /sys/devices/system/cpu/cpufreq/policy0/walt/up_rate_limit_us
-	echo 0 > /sys/devices/system/cpu/cpufreq/policy3/walt/down_rate_limit_us
-	echo 0 > /sys/devices/system/cpu/cpufreq/policy3/walt/up_rate_limit_us
-	echo 0 > /sys/devices/system/cpu/cpufreq/policy7/walt/down_rate_limit_us
-	echo 0 > /sys/devices/system/cpu/cpufreq/policy7/walt/up_rate_limit_us
+	echo 2000 > /sys/devices/system/cpu/cpufreq/policy0/walt/down_rate_limit_us
+	echo 1000 > /sys/devices/system/cpu/cpufreq/policy0/walt/up_rate_limit_us
+	echo 2000 > /sys/devices/system/cpu/cpufreq/policy3/walt/down_rate_limit_us
+	echo 1000 > /sys/devices/system/cpu/cpufreq/policy3/walt/up_rate_limit_us
+	echo 1000 > /sys/devices/system/cpu/cpufreq/policy7/walt/down_rate_limit_us
+	echo 2000 > /sys/devices/system/cpu/cpufreq/policy7/walt/up_rate_limit_us
 
 	echo 0 > /sys/devices/system/cpu/cpufreq/policy0/walt/pl
 	echo 0 > /sys/devices/system/cpu/cpufreq/policy3/walt/pl
@@ -149,12 +149,13 @@ if [ -d /proc/sys/walt ]; then
 
 	echo 595200 > /sys/devices/system/cpu/cpufreq/policy0/walt/rtg_boost_freq
 
-	echo 1113600 > /sys/devices/system/cpu/cpufreq/policy0/walt/hispeed_freq
-	echo 1190400 > /sys/devices/system/cpu/cpufreq/policy3/walt/hispeed_freq
-	echo 2400000 > /sys/devices/system/cpu/cpufreq/policy7/walt/hispeed_freq
+	echo 1017600 > /sys/devices/system/cpu/cpufreq/policy0/walt/hispeed_freq
+	echo 1056000 > /sys/devices/system/cpu/cpufreq/policy3/walt/hispeed_freq
+	echo 1209600 > /sys/devices/system/cpu/cpufreq/policy7/walt/hispeed_freq
 
-	echo 85 > /sys/devices/system/cpu/cpufreq/policy3/walt/hispeed_load
-	echo 75 > /sys/devices/system/cpu/cpufreq/policy7/walt/hispeed_load
+	echo 90 > /sys/devices/system/cpu/cpufreq/policy0/walt/hispeed_load
+	echo 90 > /sys/devices/system/cpu/cpufreq/policy3/walt/hispeed_load
+	echo 92 > /sys/devices/system/cpu/cpufreq/policy7/walt/hispeed_load
 
 else
 	echo "schedutil" > /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
@@ -191,12 +192,12 @@ done
 for llccbw in $bus_dcvs/LLCC/*bwmon-llcc
 do
 	echo "4577 7110 9155 12298 14236 16265" > $llccbw/mbps_zones
-	echo 4 > $llccbw/sample_ms
+	echo 8 > $llccbw/sample_ms
 	echo 80 > $llccbw/io_percent
 	echo 20 > $llccbw/hist_memory
-	echo 30 > $llccbw/down_thres
+	echo 40 > $llccbw/down_thres
 	echo 0 > $llccbw/guard_band_mbps
-	echo 250 > $llccbw/up_scale
+	echo 150 > $llccbw/up_scale
 	echo 1600 > $llccbw/idle_mbps
 	echo 40 > $llccbw/window_ms
 done
@@ -204,12 +205,12 @@ done
 for ddrbw in $bus_dcvs/DDR/*bwmon-ddr
 do
 	echo "2086 5931 7980 10437 12157 14060 16113" > $ddrbw/mbps_zones
-	echo 4 > $ddrbw/sample_ms
+	echo 8 > $ddrbw/sample_ms
 	echo 80 > $ddrbw/io_percent
 	echo 20 > $ddrbw/hist_memory
-	echo 30 > $ddrbw/down_thres
+	echo 40 > $ddrbw/down_thres
 	echo 0 > $ddrbw/guard_band_mbps
-	echo 250 > $ddrbw/up_scale
+	echo 150 > $ddrbw/up_scale
 	echo 1600 > $ddrbw/idle_mbps
 	echo 40 > $ddrbw/window_ms
 done

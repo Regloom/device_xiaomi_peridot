@@ -1,462 +1,766 @@
 {
-    "Nodes": [
-        {
-            "Name": "CPUMinFreq",
-            "Path": "/sys/kernel/msm_performance/parameters/cpu_min_freq",
-            "Values": [
-                "0:1113600 1:1113600 2:1113600 3:1478400 4:1478400 5:1478400 6:1478400 7:1670400",
-                "0:1113600 1:1113600 2:1113600 3:1190400 4:1190400 5:1190400 6:1190400 7:0",
-                "0:0 1:0 2:0 3:0 4:0 5:0 6:0 7:0"
-            ],
-            "DefaultIndex": 2,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "CPUMaxFreq",
-            "Path": "/sys/kernel/msm_performance/parameters/cpu_max_freq",
-            "Values": [
-                "0:1593600 1:1593600 2:1593600 3:2188800 4:2188800 5:2188800 6:2188800 7:2400000",
-                "0:2147483647 1:2147483647 2:2147483647 3:2147483647 4:2147483647 5:2147483647 6:2147483647 7:2147483647"
-            ],
-            "DefaultIndex": 1,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "GPUMinFreq",
-            "Path": "/sys/class/kgsl/kgsl-3d0/devfreq/min_freq",
-            "Values": [
-                "500000000",
-                "255000000",
-                "150000000"
-            ],
-            "DefaultIndex": 2,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "GPUMaxFreq",
-            "Path": "/sys/class/kgsl/kgsl-3d0/devfreq/max_freq",
-            "Values": [
-                "684000000",
-                "950000000",
-                "1100000000"
-            ],
-            "DefaultIndex": 2,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "KProfilesScreenOn",
-            "Path": "/sys/kernel/kprofiles/screen_on",
-            "Values": [
-                "0",
-                "1"
-            ],
-            "DefaultIndex": 1,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "PowerHALMainState",
-            "Path": "vendor.powerhal.state",
-            "Values": [
-                "SUSTAINED_PERFORMANCE",
-                ""
-            ],
-            "DefaultIndex": 1,
-            "ResetOnInit": true,
-            "Type": "Property"
-        },
-        {
-            "Name": "PowerHALRenderingState",
-            "Path": "vendor.powerhal.rendering",
-            "Values": [
-                "EXPENSIVE_RENDERING",
-                ""
-            ],
-            "DefaultIndex": 1,
-            "ResetOnInit": true,
-            "Type": "Property"
-        },
-        {
-            "Name": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrMinFreq",
-            "Path": "/sys/devices/system/cpu/bus_dcvs/DDR/24091000.qcom,bwmon-ddr/min_freq",
-            "Values": [
-                "1555000",
-                "681000",
-                "547000"
-            ],
-            "DefaultIndex": 2,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccSampleMs",
-            "Path": "/sys/devices/system/cpu/bus_dcvs/LLCC/240b7400.qcom,bwmon-llcc/sample_ms",
-            "Values": [
-                "4",
-                "16",
-                "33"
-            ],
-            "DefaultIndex": 0,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccIoPercent",
-            "Path": "/sys/devices/system/cpu/bus_dcvs/LLCC/240b7400.qcom,bwmon-llcc/io_percent",
-            "Values": [
-                "80",
-                "100"
-            ],
-            "DefaultIndex": 0,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccHystLength",
-            "Path": "/sys/devices/system/cpu/bus_dcvs/LLCC/240b7400.qcom,bwmon-llcc/hyst_length",
-            "Values": [
-                "0"
-            ],
-            "DefaultIndex": 0,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccHistMemory",
-            "Path": "/sys/devices/system/cpu/bus_dcvs/LLCC/240b7400.qcom,bwmon-llcc/hist_memory",
-            "Values": [
-                "20",
-                "0"
-            ],
-            "DefaultIndex": 0,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccHystTriggerCount",
-            "Path": "/sys/devices/system/cpu/bus_dcvs/LLCC/240b7400.qcom,bwmon-llcc/hyst_trigger_count",
-            "Values": [
-                "3",
-                "0"
-            ],
-            "DefaultIndex": 0,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrSampleMs",
-            "Path": "/sys/devices/system/cpu/bus_dcvs/DDR/24091000.qcom,bwmon-ddr/sample_ms",
-            "Values": [
-                "4",
-                "16",
-                "33"
-            ],
-            "DefaultIndex": 0,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrIoPercent",
-            "Path": "/sys/devices/system/cpu/bus_dcvs/DDR/24091000.qcom,bwmon-ddr/io_percent",
-            "Values": [
-                "80",
-                "100"
-            ],
-            "DefaultIndex": 0,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrHystLength",
-            "Path": "/sys/devices/system/cpu/bus_dcvs/DDR/24091000.qcom,bwmon-ddr/hyst_length",
-            "Values": [
-                "0"
-            ],
-            "DefaultIndex": 0,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrHistMemory",
-            "Path": "/sys/devices/system/cpu/bus_dcvs/DDR/24091000.qcom,bwmon-ddr/hist_memory",
-            "Values": [
-                "20",
-                "0"
-            ],
-            "DefaultIndex": 0,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrHystTriggerCount",
-            "Path": "/sys/devices/system/cpu/bus_dcvs/DDR/24091000.qcom,bwmon-ddr/hyst_trigger_count",
-            "Values": [
-                "3",
-                "0"
-            ],
-            "DefaultIndex": 0,
-            "ResetOnInit": true
-        }
-    ],
-    "Actions": [
-        {
-            "PowerHint": "INTERACTION",
-            "Node": "CPUMinFreq",
-            "Value": "0:1113600 1:1113600 2:1113600 3:1190400 4:1190400 5:1190400 6:1190400 7:0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "LAUNCH",
-            "Node": "CPUMinFreq",
-            "Value": "0:1113600 1:1113600 2:1113600 3:1478400 4:1478400 5:1478400 6:1478400 7:1670400",
-            "Duration": 1000
-        },
-        {
-            "PowerHint": "CAMERA_LAUNCH",
-            "Node": "CPUMinFreq",
-            "Value": "0:1113600 1:1113600 2:1113600 3:1478400 4:1478400 5:1478400 6:1478400 7:1670400",
-            "Duration": 1000
-        },
-        {
-            "PowerHint": "GAME_LOADING",
-            "Node": "CPUMinFreq",
-            "Value": "0:1113600 1:1113600 2:1113600 3:1478400 4:1478400 5:1478400 6:1478400 7:1670400",
-            "Duration": 2000
-        },
-        {
-            "PowerHint": "GAME_LOADING",
-            "Node": "GPUMinFreq",
-            "Value": "500000000",
-            "Duration": 2000
-        },
-        {
-            "PowerHint": "EXPENSIVE_RENDERING",
-            "Node": "GPUMinFreq",
-            "Value": "255000000",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "EXPENSIVE_RENDERING",
-            "Node": "PowerHALRenderingState",
-            "Value": "EXPENSIVE_RENDERING",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "SUSTAINED_PERFORMANCE",
-            "Node": "GPUMaxFreq",
-            "Value": "950000000",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "SUSTAINED_PERFORMANCE",
-            "Node": "PowerHALMainState",
-            "Value": "SUSTAINED_PERFORMANCE",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "LOW_POWER",
-            "Node": "CPUMaxFreq",
-            "Value": "0:1593600 1:1593600 2:1593600 3:2188800 4:2188800 5:2188800 6:2188800 7:2400000",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "LOW_POWER",
-            "Node": "GPUMaxFreq",
-            "Value": "684000000",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "DISPLAY_INACTIVE",
-            "Node": "KProfilesScreenOn",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_LOW",
-            "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccSampleMs",
-            "Value": "33",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_LOW",
-            "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccIoPercent",
-            "Value": "100",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_LOW",
-            "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccHystLength",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_LOW",
-            "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccHistMemory",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_LOW",
-            "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccHystTriggerCount",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_LOW",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrSampleMs",
-            "Value": "33",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_LOW",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrIoPercent",
-            "Value": "100",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_LOW",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrHystLength",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_LOW",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrHistMemory",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_LOW",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrHystTriggerCount",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_LOW",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrMinFreq",
-            "Value": "547000",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_MID",
-            "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccSampleMs",
-            "Value": "33",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_MID",
-            "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccIoPercent",
-            "Value": "100",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_MID",
-            "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccHystLength",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_MID",
-            "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccHistMemory",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_MID",
-            "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccHystTriggerCount",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_MID",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrSampleMs",
-            "Value": "33",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_MID",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrIoPercent",
-            "Value": "100",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_MID",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrHystLength",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_MID",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrHistMemory",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_MID",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrHystTriggerCount",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_MID",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrMinFreq",
-            "Value": "547000",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_HIGH",
-            "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccSampleMs",
-            "Value": "16",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_HIGH",
-            "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccIoPercent",
-            "Value": "100",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_HIGH",
-            "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccHystLength",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_HIGH",
-            "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccHistMemory",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_HIGH",
-            "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccHystTriggerCount",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_HIGH",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrSampleMs",
-            "Value": "16",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_HIGH",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrIoPercent",
-            "Value": "100",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_HIGH",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrHystLength",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_HIGH",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrHistMemory",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_HIGH",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrHystTriggerCount",
-            "Value": "0",
-            "Duration": 0
-        },
-        {
-            "PowerHint": "CAMERA_STREAMING_HIGH",
-            "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrMinFreq",
-            "Value": "1555000",
-            "Duration": 0
-        }
-    ]
+  "Nodes": [
+    {
+      "Name": "CpuMinFreq",
+      "Path": "/sys/kernel/msm_performance/parameters/cpu_min_freq",
+      "Values": [
+        "0:1344000 1:1344000 2:1344000 3:1497600 4:1497600 5:1497600 6:1497600 7:1900800",
+        "0:1344000 1:1344000 2:1344000 3:1497600 4:1497600 5:1497600 6:1497600 7:1651200",
+        "0:1228800 1:1228800 2:1228800 3:1286400 4:1286400 5:1286400 6:1286400 7:1651200",
+        "0:1228800 1:1228800 2:1228800 3:1286400 4:1286400 5:1286400 6:1286400 7:1459200",
+        "0:902400 1:902400 2:902400 3:0 4:0 5:0 6:0 7:0",
+        "0:0 1:0 2:0 3:0 4:0 5:0 6:0 7:0"
+      ],
+      "DefaultIndex": 5,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CpuMaxFreq",
+      "Path": "/sys/kernel/msm_performance/parameters/cpu_max_freq",
+      "Values": [
+        "0:1344000 1:1344000 2:1344000 3:1824000 4:1824000 5:1824000 6:1824000 7:1900800",
+        "0:1593600 1:1593600 2:1593600 3:1824000 4:1824000 5:1824000 6:1824000 7:1900800",
+        "0:1708800 1:1708800 2:1708800 3:2073600 4:2073600 5:2073600 6:2073600 7:2150400",
+        "0:9999999 1:9999999 2:9999999 3:9999999 4:9999999 5:9999999 6:9999999 7:9999999"
+      ],
+      "DefaultIndex": 3,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "GPUMinFreq",
+      "Path": "/sys/class/kgsl/kgsl-3d0/devfreq/min_freq",
+      "Values": [
+        "500000000",
+        "353000000",
+        "255000000"
+      ],
+      "DefaultIndex": 2,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "GPUMaxFreq",
+      "Path": "/sys/class/kgsl/kgsl-3d0/devfreq/max_freq",
+      "Values": [
+        "684000000",
+        "950000000",
+        "1100000000"
+      ],
+      "DefaultIndex": 2,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "KProfilesScreenOn",
+      "Path": "/sys/kernel/kprofiles/screen_on",
+      "Values": [
+        "0",
+        "1"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "PowerHALMainState",
+      "Path": "vendor.powerhal.state",
+      "Values": [
+        "SUSTAINED_PERFORMANCE",
+        ""
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true,
+      "Type": "Property"
+    },
+    {
+      "Name": "PowerHALRenderingState",
+      "Path": "vendor.powerhal.rendering",
+      "Values": [
+        "EXPENSIVE_RENDERING",
+        ""
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true,
+      "Type": "Property"
+    },
+    {
+      "Name": "DDRMinFreq",
+      "Path": "/sys/devices/system/cpu/bus_dcvs/DDR/24091000.qcom,bwmon-ddr/min_freq",
+      "Values": [
+        "1555000",
+        "768000",
+        "547000"
+      ],
+      "DefaultIndex": 2,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "LLCCMinFreq",
+      "Path": "/sys/devices/system/cpu/bus_dcvs/LLCC/240b7400.qcom,bwmon-llcc/min_freq",
+      "Values": [
+        "600000",
+        "466500",
+        "300000"
+      ],
+      "DefaultIndex": 2,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "DDRSampleMs",
+      "Path": "/sys/devices/system/cpu/bus_dcvs/DDR/24091000.qcom,bwmon-ddr/sample_ms",
+      "Values": [
+        "33",
+        "16",
+        "8"
+      ],
+      "DefaultIndex": 2,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "LLCCSampleMs",
+      "Path": "/sys/devices/system/cpu/bus_dcvs/LLCC/240b7400.qcom,bwmon-llcc/sample_ms",
+      "Values": [
+        "33",
+        "16",
+        "8"
+      ],
+      "DefaultIndex": 2,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "SchedBoost",
+      "Path": "/proc/sys/walt/sched_boost",
+      "Values": [
+        "1",
+        "2",
+        "0"
+      ],
+      "DefaultIndex": 2,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "SchedUpmigrate",
+      "Path": "/proc/sys/walt/sched_upmigrate",
+      "Values": [
+        "50 85",
+        "71 95"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "SchedDownmigrate",
+      "Path": "/proc/sys/walt/sched_downmigrate",
+      "Values": [
+        "40 75",
+        "65 85"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "SchedMinTaskUtilForBoost",
+      "Path": "/proc/sys/walt/sched_min_task_util_for_boost",
+      "Values": [
+        "15",
+        "51"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "SchedMinTaskUtilForColocation",
+      "Path": "/proc/sys/walt/sched_min_task_util_for_colocation",
+      "Values": [
+        "15",
+        "35"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "SchedMinTaskUtilForUclamp",
+      "Path": "/proc/sys/walt/sched_min_task_util_for_uclamp",
+      "Values": [
+        "0",
+        "51"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "DynpfEnable",
+      "Path": "/sys/devices/system/cpu/dynpf/enable_dynpf",
+      "Values": [
+        "1",
+        "0"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "TAUclampMin",
+      "Path": "/dev/cpuctl/top-app/cpu.uclamp.min",
+      "Values": [
+        "50",
+        "30",
+        "25",
+        "5",
+        "0"
+      ],
+      "DefaultIndex": 4,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "TALatencySensitive",
+      "Path": "/dev/cpuctl/top-app/cpu.uclamp.latency_sensitive",
+      "Values": [
+        "1",
+        "0"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "FGUclampMin",
+      "Path": "/dev/cpuctl/foreground/cpu.uclamp.min",
+      "Values": [
+        "15",
+        "0"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "BGUclampMax",
+      "Path": "/dev/cpuctl/background/cpu.uclamp.max",
+      "Values": [
+        "25",
+        "30",
+        "45"
+      ],
+      "DefaultIndex": 2,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "SysBGUclampMax",
+      "Path": "/dev/cpuctl/system-background/cpu.uclamp.max",
+      "Values": [
+        "25",
+        "max"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CamUclampMin",
+      "Path": "/dev/cpuctl/camera-daemon/cpu.uclamp.min",
+      "Values": [
+        "40",
+        "25",
+        "15",
+        "0"
+      ],
+      "DefaultIndex": 3,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CamLatencySensitive",
+      "Path": "/dev/cpuctl/camera-daemon/cpu.uclamp.latency_sensitive",
+      "Values": [
+        "1",
+        "0"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true
+    }
+  ],
+  "Actions": [
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "CpuMinFreq",
+      "Duration": 0,
+      "Value": "0:902400 1:902400 2:902400 3:0 4:0 5:0 6:0 7:0"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "TAUclampMin",
+      "Duration": 0,
+      "Value": "5"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "TALatencySensitive",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "CpuMinFreq",
+      "Duration": 800,
+      "Value": "0:1228800 1:1228800 2:1228800 3:1286400 4:1286400 5:1286400 6:1286400 7:1459200"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "DDRMinFreq",
+      "Duration": 800,
+      "Value": "768000"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "LLCCMinFreq",
+      "Duration": 800,
+      "Value": "466500"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "SchedBoost",
+      "Duration": 800,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "SchedMinTaskUtilForBoost",
+      "Duration": 800,
+      "Value": "15"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "SchedMinTaskUtilForColocation",
+      "Duration": 800,
+      "Value": "15"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "SchedMinTaskUtilForUclamp",
+      "Duration": 800,
+      "Value": "0"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "TAUclampMin",
+      "Duration": 800,
+      "Value": "30"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "TALatencySensitive",
+      "Duration": 800,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "FGUclampMin",
+      "Duration": 800,
+      "Value": "15"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "BGUclampMax",
+      "Duration": 800,
+      "Value": "30"
+    },
+    {
+      "PowerHint": "EXPENSIVE_RENDERING",
+      "Node": "TALatencySensitive",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "EXPENSIVE_RENDERING",
+      "Node": "PowerHALRenderingState",
+      "Duration": 0,
+      "Value": "EXPENSIVE_RENDERING"
+    },
+    {
+      "PowerHint": "LOW_POWER",
+      "Node": "CpuMaxFreq",
+      "Duration": 0,
+      "Value": "0:1593600 1:1593600 2:1593600 3:1824000 4:1824000 5:1824000 6:1824000 7:1900800"
+    },
+    {
+      "PowerHint": "LOW_POWER",
+      "Node": "GPUMaxFreq",
+      "Duration": 0,
+      "Value": "684000000"
+    },
+    {
+      "PowerHint": "LOW_POWER",
+      "Node": "BGUclampMax",
+      "Duration": 0,
+      "Value": "25"
+    },
+    {
+      "PowerHint": "LOW_POWER",
+      "Node": "SysBGUclampMax",
+      "Duration": 0,
+      "Value": "25"
+    },
+    {
+      "PowerHint": "SUSTAINED_PERFORMANCE",
+      "Node": "CpuMaxFreq",
+      "Duration": 0,
+      "Value": "0:1708800 1:1708800 2:1708800 3:2073600 4:2073600 5:2073600 6:2073600 7:2150400"
+    },
+    {
+      "PowerHint": "SUSTAINED_PERFORMANCE",
+      "Node": "GPUMaxFreq",
+      "Duration": 0,
+      "Value": "950000000"
+    },
+    {
+      "PowerHint": "SUSTAINED_PERFORMANCE",
+      "Node": "PowerHALMainState",
+      "Duration": 0,
+      "Value": "SUSTAINED_PERFORMANCE"
+    },
+    {
+      "PowerHint": "FIXED_PERFORMANCE",
+      "Node": "CpuMinFreq",
+      "Duration": 0,
+      "Value": "0:1344000 1:1344000 2:1344000 3:1497600 4:1497600 5:1497600 6:1497600 7:1651200"
+    },
+    {
+      "PowerHint": "FIXED_PERFORMANCE",
+      "Node": "GPUMinFreq",
+      "Duration": 0,
+      "Value": "500000000"
+    },
+    {
+      "PowerHint": "DISPLAY_INACTIVE",
+      "Node": "KProfilesScreenOn",
+      "Duration": 0,
+      "Value": "0"
+    },
+    {
+      "PowerHint": "DISPLAY_INACTIVE",
+      "Node": "CpuMaxFreq",
+      "Duration": 0,
+      "Value": "0:1344000 1:1344000 2:1344000 3:1824000 4:1824000 5:1824000 6:1824000 7:1900800"
+    },
+    {
+      "PowerHint": "DISPLAY_INACTIVE",
+      "Node": "DDRSampleMs",
+      "Duration": 0,
+      "Value": "33"
+    },
+    {
+      "PowerHint": "DISPLAY_INACTIVE",
+      "Node": "LLCCSampleMs",
+      "Duration": 0,
+      "Value": "33"
+    },
+    {
+      "PowerHint": "DISPLAY_INACTIVE",
+      "Node": "BGUclampMax",
+      "Duration": 0,
+      "Value": "25"
+    },
+    {
+      "PowerHint": "DISPLAY_INACTIVE",
+      "Node": "SysBGUclampMax",
+      "Duration": 0,
+      "Value": "25"
+    },
+    {
+      "PowerHint": "GAME",
+      "Node": "GPUMinFreq",
+      "Duration": 0,
+      "Value": "353000000"
+    },
+    {
+      "PowerHint": "GAME",
+      "Node": "DDRMinFreq",
+      "Duration": 0,
+      "Value": "768000"
+    },
+    {
+      "PowerHint": "GAME",
+      "Node": "SchedBoost",
+      "Duration": 0,
+      "Value": "2"
+    },
+    {
+      "PowerHint": "GAME",
+      "Node": "TAUclampMin",
+      "Duration": 0,
+      "Value": "25"
+    },
+    {
+      "PowerHint": "GAME",
+      "Node": "TALatencySensitive",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "GAME",
+      "Node": "SchedMinTaskUtilForUclamp",
+      "Duration": 0,
+      "Value": "0"
+    },
+    {
+      "PowerHint": "GAME",
+      "Node": "BGUclampMax",
+      "Duration": 0,
+      "Value": "25"
+    },
+    {
+      "PowerHint": "GAME",
+      "Node": "SysBGUclampMax",
+      "Duration": 0,
+      "Value": "25"
+    },
+    {
+      "PowerHint": "GAME_LOADING",
+      "Node": "CpuMinFreq",
+      "Duration": 5000,
+      "Value": "0:1344000 1:1344000 2:1344000 3:1497600 4:1497600 5:1497600 6:1497600 7:1900800"
+    },
+    {
+      "PowerHint": "GAME_LOADING",
+      "Node": "DDRMinFreq",
+      "Duration": 5000,
+      "Value": "1555000"
+    },
+    {
+      "PowerHint": "GAME_LOADING",
+      "Node": "LLCCMinFreq",
+      "Duration": 5000,
+      "Value": "600000"
+    },
+    {
+      "PowerHint": "GAME_LOADING",
+      "Node": "TAUclampMin",
+      "Duration": 5000,
+      "Value": "50"
+    },
+    {
+      "PowerHint": "GAME_LOADING",
+      "Node": "TALatencySensitive",
+      "Duration": 5000,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "AUDIO_STREAMING_LOW_LATENCY",
+      "Node": "TALatencySensitive",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "AUDIO_STREAMING_LOW_LATENCY",
+      "Node": "FGUclampMin",
+      "Duration": 0,
+      "Value": "15"
+    },
+    {
+      "PowerHint": "CAMERA_LAUNCH",
+      "Node": "CpuMinFreq",
+      "Duration": 1000,
+      "Value": "0:1228800 1:1228800 2:1228800 3:1286400 4:1286400 5:1286400 6:1286400 7:1651200"
+    },
+    {
+      "PowerHint": "CAMERA_LAUNCH",
+      "Node": "SchedBoost",
+      "Duration": 1000,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "CAMERA_LAUNCH",
+      "Node": "TAUclampMin",
+      "Duration": 1000,
+      "Value": "50"
+    },
+    {
+      "PowerHint": "CAMERA_LAUNCH",
+      "Node": "CamUclampMin",
+      "Duration": 1000,
+      "Value": "40"
+    },
+    {
+      "PowerHint": "CAMERA_LAUNCH",
+      "Node": "CamLatencySensitive",
+      "Duration": 1000,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_LOW",
+      "Node": "DDRSampleMs",
+      "Duration": 0,
+      "Value": "33"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_LOW",
+      "Node": "LLCCSampleMs",
+      "Duration": 0,
+      "Value": "33"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_LOW",
+      "Node": "SchedUpmigrate",
+      "Duration": 0,
+      "Value": "50 85"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_LOW",
+      "Node": "SchedDownmigrate",
+      "Duration": 0,
+      "Value": "40 75"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_LOW",
+      "Node": "DynpfEnable",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_LOW",
+      "Node": "CamUclampMin",
+      "Duration": 0,
+      "Value": "15"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_LOW",
+      "Node": "CamLatencySensitive",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_LOW",
+      "Node": "BGUclampMax",
+      "Duration": 0,
+      "Value": "30"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_MID",
+      "Node": "DDRSampleMs",
+      "Duration": 0,
+      "Value": "33"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_MID",
+      "Node": "LLCCSampleMs",
+      "Duration": 0,
+      "Value": "33"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_MID",
+      "Node": "SchedUpmigrate",
+      "Duration": 0,
+      "Value": "50 85"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_MID",
+      "Node": "SchedDownmigrate",
+      "Duration": 0,
+      "Value": "40 75"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_MID",
+      "Node": "DynpfEnable",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_MID",
+      "Node": "CamUclampMin",
+      "Duration": 0,
+      "Value": "15"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_MID",
+      "Node": "CamLatencySensitive",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_MID",
+      "Node": "BGUclampMax",
+      "Duration": 0,
+      "Value": "30"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_HIGH",
+      "Node": "DDRSampleMs",
+      "Duration": 0,
+      "Value": "16"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_HIGH",
+      "Node": "LLCCSampleMs",
+      "Duration": 0,
+      "Value": "16"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_HIGH",
+      "Node": "DDRMinFreq",
+      "Duration": 0,
+      "Value": "1555000"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_HIGH",
+      "Node": "LLCCMinFreq",
+      "Duration": 0,
+      "Value": "600000"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_HIGH",
+      "Node": "SchedUpmigrate",
+      "Duration": 0,
+      "Value": "50 85"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_HIGH",
+      "Node": "SchedDownmigrate",
+      "Duration": 0,
+      "Value": "40 75"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_HIGH",
+      "Node": "DynpfEnable",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_HIGH",
+      "Node": "CamUclampMin",
+      "Duration": 0,
+      "Value": "25"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_HIGH",
+      "Node": "CamLatencySensitive",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "CAMERA_STREAMING_HIGH",
+      "Node": "BGUclampMax",
+      "Duration": 0,
+      "Value": "25"
+    }
+  ],
+  "AdpfConfig": [
+    {
+      "Name": "ADPF_DEFAULT",
+      "PID_On": true,
+      "PID_Po": 1.2,
+      "PID_Pu": 0.6,
+      "PID_I": 0.001,
+      "PID_I_Init": 80,
+      "PID_I_High": 512,
+      "PID_I_Low": -30,
+      "PID_Do": 500.0,
+      "PID_Du": 0.0,
+      "SamplingWindow_P": 1,
+      "SamplingWindow_I": 0,
+      "SamplingWindow_D": 1,
+      "UclampMin_On": true,
+      "UclampMin_Init": 64,
+      "UclampMin_LoadUp": 128,
+      "UclampMin_LoadReset": 128,
+      "UclampMin_High": 256,
+      "UclampMin_Low": 0,
+      "ReportingRateLimitNs": 8333333,
+      "TargetTimeFactor": 1.0,
+      "StaleTimeFactor": 10.0,
+      "GpuBoost": false
+    }
+  ]
 }
