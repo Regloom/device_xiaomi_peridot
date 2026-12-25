@@ -403,13 +403,8 @@ case "$target" in
 esac
 
 baseband=`getprop ro.baseband`
-#enable atfwd daemon all targets except sda, apq, qcs
-case "$baseband" in
-    "apq" | "sda" | "qcs" )
-        setprop persist.vendor.radio.atfwd.start false;;
-    *)
-        setprop persist.vendor.radio.atfwd.start true;;
-esac
+# Keep ATFWD-daemon disabled on peridot to avoid unnecessary modem wakeups
+setprop persist.vendor.radio.atfwd.start false
 
 #set default lcd density
 #Since lcd density has read only

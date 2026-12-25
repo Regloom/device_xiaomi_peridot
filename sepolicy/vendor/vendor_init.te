@@ -1,8 +1,11 @@
 set_prop(vendor_init, audio_prop)
+set_prop(vendor_init, vendor_cnd_prop)
+set_prop(vendor_init, vendor_cnd_vendor_prop)
 set_prop(vendor_init, vendor_deviceid_prop)
 set_prop(vendor_init, vendor_fp_prop)
 set_prop(vendor_init, vendor_ims_prop)
 set_prop(vendor_init, vendor_media_performance_class)
+set_prop(vendor_init, vendor_mwqem_prop)
 set_prop(vendor_init, vendor_ssr_prop)
 set_prop(vendor_init, vendor_thermal_normal_prop)
 
