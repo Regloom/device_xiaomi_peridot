@@ -9893,13 +9893,6 @@
     <carrier_config mcc="424" mnc="3">
         <boolean name="config_use_cnap_presentation" value="true" />
     </carrier_config>
-    <carrier_config mcc="602" mnc="1">
-        <boolean name="carrier_default_wfc_ims_enabled_bool" value="true" />
-        <boolean name="config_restore_participants_presentation" value="true" />
-        <boolean name="display_hd_plus_icon_bool" value="true" />
-        <boolean name="wos_flight_mode_support_bool" value="false" />
-        <boolean name="mtk_wos_flight_mode_support_bool" value="false" />
-    </carrier_config>
     <carrier_config mcc="602" mnc="3">
         <int name="carrier_default_wfc_ims_mode_int" value="2" />
         <boolean name="wos_flight_mode_support_bool" value="false" />
@@ -11143,7 +11136,13 @@
     <!--埃及 EG Orange-->
     <carrier_config mcc="602" mnc="01">
         <boolean name="carrier_volte_available_bool" value="true" />
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
         <boolean name="carrier_vt_available_bool" value="true" />
+        <boolean name="carrier_default_wfc_ims_enabled_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="2" />
+        <boolean name="config_restore_participants_presentation" value="true" />
+        <boolean name="display_hd_plus_icon_bool" value="true" />
+        <boolean name="wos_flight_mode_support_bool" value="false" />
     </carrier_config>
     <!--埃及 EG Etisalat-->
     <carrier_config mcc="602" mnc="03">
