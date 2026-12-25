@@ -1,17 +1,69 @@
 <?xml version='1.0' encoding='utf-8' standalone='yes' ?>
 <displayConfiguration>
     <!-- Global Brightness-Nit mapping -->
-    <screenBrightnessMap>
+    <screenBrightnessMap interpolation="linear">
         <point>
             <value>0.000854597</value>
             <nits>2.0</nits>
         </point>
         <point>
-            <value>0.499938</value>
-            <nits>500.0</nits>
+            <value>0.001831166</value>
+            <nits>3.38</nits>
         </point>
         <point>
-            <value>0.999816872</value>
+            <value>0.005371422</value>
+            <nits>7.48</nits>
+        </point>
+        <point>
+            <value>0.013855826</value>
+            <nits>15.4</nits>
+        </point>
+        <point>
+            <value>0.033449307</value>
+            <nits>30.8</nits>
+        </point>
+        <point>
+            <value>0.052981749</value>
+            <nits>49.0</nits>
+        </point>
+        <point>
+            <value>0.083745346</value>
+            <nits>75.7</nits>
+        </point>
+        <point>
+            <value>0.142830983</value>
+            <nits>123.3</nits>
+        </point>
+        <point>
+            <value>0.199475066</value>
+            <nits>182.0</nits>
+        </point>
+        <point>
+            <value>0.295672343</value>
+            <nits>273.0</nits>
+        </point>
+        <point>
+            <value>0.440700726</value>
+            <nits>410.0</nits>
+        </point>
+        <point>
+            <value>0.499969481</value>
+            <nits>471.0</nits>
+        </point>
+        <point>
+            <value>0.539583715</value>
+            <nits>510.0</nits>
+        </point>
+        <point>
+            <value>0.705853629</value>
+            <nits>704.0</nits>
+        </point>
+        <point>
+            <value>0.876518342</value>
+            <nits>934.0</nits>
+        </point>
+        <point>
+            <value>0.999816883</value>
             <nits>1200.0</nits>
         </point>
         <point>
@@ -39,7 +91,7 @@
         <!-- Thermal limitation for HBM -->
         <thermalStatusLimit>critical</thermalStatusLimit>
         <!-- Low power mode limitation for HBM -->
-        <allowInLowPowerMode>true</allowInLowPowerMode>
+        <allowInLowPowerMode>false</allowInLowPowerMode>
         <minimumHdrPercentOfScreen>0</minimumHdrPercentOfScreen>
         <sdrHdrRatioMap>
             <point>
@@ -52,10 +104,12 @@
             </point>
         </sdrHdrRatioMap>
     </highBrightnessMode>
-    <screenBrightnessRampFastDecrease>0.41590282</screenBrightnessRampFastDecrease>
-    <screenBrightnessRampFastIncrease>0.41590282</screenBrightnessRampFastIncrease>
-    <screenBrightnessRampIncreaseMaxMillis>1000</screenBrightnessRampIncreaseMaxMillis>
-    <screenBrightnessRampDecreaseMaxMillis>1000</screenBrightnessRampDecreaseMaxMillis>
-    <ambientLightHorizonLong>5000</ambientLightHorizonLong>
-    <ambientLightHorizonShort>1000</ambientLightHorizonShort>
+    <screenBrightnessRampFastDecrease>0.60</screenBrightnessRampFastDecrease>
+    <screenBrightnessRampFastIncrease>0.60</screenBrightnessRampFastIncrease>
+    <screenBrightnessRampSlowDecrease>0.25</screenBrightnessRampSlowDecrease>
+    <screenBrightnessRampSlowIncrease>0.25</screenBrightnessRampSlowIncrease>
+    <screenBrightnessRampIncreaseMaxMillis>2500</screenBrightnessRampIncreaseMaxMillis>
+    <screenBrightnessRampDecreaseMaxMillis>2500</screenBrightnessRampDecreaseMaxMillis>
+    <ambientLightHorizonLong>7500</ambientLightHorizonLong>
+    <ambientLightHorizonShort>2000</ambientLightHorizonShort>
 </displayConfiguration>
