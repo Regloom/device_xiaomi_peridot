@@ -106,12 +106,8 @@ persist.vendor.fingerprint.sensor_location=610|2437|105
 # FUSE
 persist.sys.fuse.passthrough.enable=true
 
-# GNSS
-persist.backup.ntpServer=0.pool.ntp.org
-
 # Graphics
 debug.angle.feature_overrides_enabled=preferLinearFilterForYUV:mapUnspecifiedColorSpaceToPassThrough
-debug.egl.hw=0
 debug.renderengine.backend=skiavkthreaded
 debug.sf.auto_latch_unsignaled=0
 debug.hwui.skia_tracing_enabled=false
@@ -148,7 +144,6 @@ debug.sf.earlyGl.sf.duration=10500000
 debug.sf.enable_gl_backpressure=0
 debug.sf.enable_transaction_tracing=false
 debug.sf.frame_rate_multiple_threshold=120
-debug.sf.hw=0
 debug.sf.hwc.min.duration=8400000
 debug.sf.late.app.duration.120=11666666
 debug.sf.late.app.duration.144=10333333
@@ -164,7 +159,6 @@ debug.sf.late.sf.duration.240=6208332
 debug.sf.late.sf.duration.60=15666666
 debug.sf.late.sf.duration.90=15111111
 debug.sf.late.sf.duration=10500000
-debug.sf.predict_hwc_composition_strategy=0
 debug.sf.treat_170m_as_sRGB=1
 debug.sf.region_sampling_timer_timeout_ns=200000000
 debug.sf.region_sampling_period_ns=200000000
@@ -289,7 +283,7 @@ persist.vendor.radio.enableadvancedscan=true
 persist.vendor.radio.procedure_bytes=SKIP
 persist.vendor.radio.sib16_support=1
 persist.vendor.rcs.singlereg.feature=1
-ro.com.android.dataroaming=true
+ro.com.android.dataroaming=false
 ro.vendor.radio.build_profile=miui
 ro.vendor.radio.build_region=global
 

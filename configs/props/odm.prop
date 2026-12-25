@@ -72,7 +72,9 @@ import /odm/etc/odm_${ro.boot.hwc}.prop
 persist.vendor.ssr.restart_level=ALL_ENABLE
 
 # Sensors
-persist.vendor.debug.collision.dfx=true
+persist.vendor.sensor.mischeck=false
+persist.vendor.debug.collision.dfx=false
+persist.vendor.debug.collision.disable=true
 
 # Thermal
 persist.vendor.tracking.dfs=true

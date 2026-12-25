@@ -6,6 +6,7 @@ allow hal_camera fwk_sensor_hwservice:hwservice_manager find;
 allow hal_camera system_server:binder { call transfer };
 allow hal_camera system_server:binder transfer;
 allow hal_camera system_server:fd *;
+binder_call(hal_camera_default, platform_app_all)
 allow hal_camera_default sysfs_wake_lock:file { open read write };
 allow hal_camera_default self:process execmem;
 allow hal_camera_default self:capability ipc_lock;
@@ -53,6 +54,7 @@ set_prop(hal_camera_default, vendor_camera_p3enable_prop)
 set_prop(hal_camera_default, vendor_camera_xdrversion_prop)
 set_prop(hal_camera_default, log_prop)
 hal_client_domain(hal_camera_default, hal_power)
+hal_client_domain(hal_camera_default, vendor_hal_qspmhal)
 hal_server_domain(hal_camera_default, hal_camera_mivi)
 hal_server_domain(hal_camera_default, hal_camera_aon)
 hal_server_domain(hal_camera_default, hal_quickcamera)
