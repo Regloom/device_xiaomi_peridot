@@ -14,7 +14,6 @@ allow vendor_init debugfs_tracing_debug:file w_file_perms;
 allow vendor_init sysfs:lnk_file setattr;
 allow init proc:file { open write };
 set_prop(vendor_init, vendor_ssr_prop)
-set_prop(vendor_init, vendor_qcc_prop)
 set_prop(vendor_init, vendor_camera_prop)
 set_prop(vendor_init, vendor_fp_prop)
 set_prop(vendor_init, vendor_fp_info_prop)

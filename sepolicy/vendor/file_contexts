@@ -65,9 +65,6 @@
 /data/vendor/mac_addr(/.*)?                                                                                          u:object_r:vendor_mac_vendor_data_file:s0
 /vendor/bin/nv_mac                                                                                                   u:object_r:vendor_wcnss_service_exec:s0
 
-# Mlipay
-/(odm|vendor/odm|system/vendor)/bin/mlipayd                                                                          u:object_r:hal_mlipay_default_exec:s0
-
 # Thermal
 /sys/class/thermal/thermal_message/flash_state                                                                       u:object_r:sys_thermal_flash_state:s0
 /sys/devices/virtual/thermal/thermal_message/flash_state                                                             u:object_r:sys_thermal_flash_state:s0

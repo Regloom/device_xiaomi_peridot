@@ -8,6 +8,3 @@ vendor.google.google_battery.IGoogleBattery/default                             
 
 # Fingerprint
 vendor.xiaomi.hardware.fx.tunnel.IMiFxTunnel/default                             u:object_r:vendor_hal_fingerprint_service_xiaomi:s0
-
-# Mlipay
-vendor.xiaomi.hardware.mlipay.IMlipayService/default                             u:object_r:hal_mlipay_service:s0
