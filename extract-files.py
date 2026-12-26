@@ -101,15 +101,10 @@ lib_fixups: lib_fixups_user_type = {
         'libqshcamera',
     ): lib_fixup_odm_suffix,
     (
-        'vendor.qti.diaghal@1.0',
-        'vendor.qti.hardware.qccsyshal@1.0',
-        'vendor.qti.hardware.qccsyshal@1.1',
-        'vendor.qti.hardware.qccsyshal@1.2',
         'vendor.qti.hardware.wifidisplaysession@1.0',
         'vendor.qti.ImsRtpService-V1-ndk',
         'vendor.qti.imsrtpservice@3.0',
         'vendor.qti.imsrtpservice@3.1',
-        'vendor.qti.qccvndhal_aidl-V1-ndk',
     ): lib_fixup_vendor_suffix,
 }
 
@@ -355,11 +350,9 @@ blob_fixups: blob_fixups_user_type = {
             '8b ae ec f2 29 01 0b ca 29 01 0a aa 89 0f 00 b5 69 09 88 52',
         ),
     (
-        'vendor/bin/qcc-vendor',
         'vendor/bin/qms',
         'vendor/bin/cnd',
         'vendor/lib64/libcne.so',
-        'vendor/lib64/libqcc_sdk.so',
     ): blob_fixup()
         .add_needed('libbinder_shim.so'),
     'vendor/lib64/libCneAppJni.so': blob_fixup()
@@ -407,8 +400,11 @@ blob_fixups: blob_fixups_user_type = {
             r'<bool name="gallery_support_dolby">true</bool>',
             '<bool name="gallery_support_dolby">false</bool>'
         ), 
-    'system_ext/lib64/vendor.qti.hardware.qccsyshal@1.2-halimpl.so': blob_fixup()
-        .replace_needed('libprotobuf-cpp-full.so', 'libprotobuf-cpp-full-21.7.so'),
+    'odm/etc/izat_device.conf': blob_fixup()
+        .regex_replace(
+            r'(PROCESS_NAME=(?:xtwifi-inet-agent|xtwifi-client|edgnss-daemon)\nPROCESS_ARGUMENT=.*\nPROCESS_STATE=)ENABLED',
+            r'\1DISABLED',
+        ),
     (
         'odm/lib64/libCOppLceTonemapAPI.so',
         'odm/lib64/libCS.so',
@@ -424,9 +420,11 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .replace_needed('libtensorflowlite_c.so', 'libtensorflowlite_c_vendor.so'),
     'odm/etc/init/vendor.qti.camera.provider-service_64.rc': blob_fixup()
-        .regex_replace(r'^(.*\n){5}', '\\1    setenv JE_MALLOC_ZERO_FILLING 1\n'),
+        .regex_replace(
+            r'(service vendor\.camera-provider /odm/bin/hw/vendor\.qti\.camera\.provider-service_64\n)(?!    setenv JE_MALLOC_ZERO_FILLING 1\n)',
+            r'\1    setenv JE_MALLOC_ZERO_FILLING 1\n',
+        ),
     (
-        'vendor/etc/seccomp_policy/atfwd@2.0.policy',
         'vendor/etc/seccomp_policy/codec2.vendor.ext-arm64.policy',
         'vendor/etc/seccomp_policy/qti-systemd.policy',
     ): blob_fixup()
