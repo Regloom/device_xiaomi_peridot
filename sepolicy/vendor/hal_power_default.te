@@ -37,7 +37,7 @@ allow hal_power_default vendor_latency_device:chr_file ioctl;
 allow hal_power_default touchfeature_device:chr_file { ioctl open read write };
 
 # Capability rules
-allow hal_power_default self:capability sys_admin;
+allow hal_power_default self:capability { sys_admin sys_nice };
 
 # Do not audit dac_override capability
 dontaudit hal_power_default self:capability dac_override;
