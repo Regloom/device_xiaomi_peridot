@@ -71,10 +71,10 @@ ro.config.low_ram=false
 ro.config.per_app_memcg=true
 
 # Dexopt
-pm.dexopt.ab-ota=speed
+pm.dexopt.ab-ota=speed-profile
 pm.dexopt.bg-dexopt=speed
-pm.dexopt.boot-after-mainline-update=speed
-pm.dexopt.boot-after-ota=speed
+pm.dexopt.boot-after-mainline-update=verify
+pm.dexopt.boot-after-ota=verify
 pm.dexopt.first-boot=speed-profile
 
 # Media
