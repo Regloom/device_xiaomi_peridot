@@ -350,7 +350,6 @@ blob_fixups: blob_fixups_user_type = {
             '8b ae ec f2 29 01 0b ca 29 01 0a aa 89 0f 00 b5 69 09 88 52',
         ),
     (
-        'vendor/bin/qms',
         'vendor/bin/cnd',
         'vendor/lib64/libcne.so',
     ): blob_fixup()
@@ -402,7 +401,11 @@ blob_fixups: blob_fixups_user_type = {
         ), 
     'odm/etc/izat_device.conf': blob_fixup()
         .regex_replace(
-            r'(PROCESS_NAME=(?:xtwifi-inet-agent|xtwifi-client|edgnss-daemon)\nPROCESS_ARGUMENT=.*\nPROCESS_STATE=)ENABLED',
+            r'(FREE_WIFI_SCAN_INJECT|SUPL_WIFI|WIFI_SUPPLICANT_INFO)=BASIC',
+            r'\1=DISABLED',
+        )
+        .regex_replace(
+            r'(PROCESS_NAME=(?:lowi-server|xtwifi-inet-agent|xtwifi-client|edgnss-daemon)\nPROCESS_ARGUMENT=.*\nPROCESS_STATE=)ENABLED',
             r'\1DISABLED',
         ),
     (
