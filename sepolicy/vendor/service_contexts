@@ -2,6 +2,7 @@
 vendor.xiaomi.hardware.quickcamera.IQuickCameraService/default                   u:object_r:hal_quickcamera_service:s0
 vendor.xiaomi.hardware.aidlbgservice.IBGService/default                          u:object_r:hal_aidlbgservice_service:s0
 vendor.xiaomi.hardware.aon.IAlwaysOn/miaonservicehal                             u:object_r:hal_camera_aon_service:s0
+vendor.xiaomi.hardware.camera.synthetic.IVirtualCameraRegistrar/default          u:object_r:vendor_camera_synthetic_service:s0
 
 # Dummy google battery
 vendor.google.google_battery.IGoogleBattery/default                              u:object_r:hal_dummy_googlebattery_service:s0

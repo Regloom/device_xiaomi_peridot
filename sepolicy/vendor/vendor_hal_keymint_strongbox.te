@@ -1,0 +1,2 @@
+wakelock_use(vendor_hal_keymint_strongbox)
+allow vendor_hal_keymint_strongbox hal_system_suspend_service:service_manager find;

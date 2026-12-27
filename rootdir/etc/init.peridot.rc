@@ -309,7 +309,8 @@ on property:sys.boot_completed=1
     chown system system /sys/kernel/kprofiles/screen_on
     chmod 0664 /sys/kernel/kprofiles/screen_on
 
-    # Enable PowerHAL hint processing
+# Enable PowerHAL hint processing after both boot and post-boot tuning complete
+on property:sys.boot_completed=1 && property:vendor.post_boot.parsed=1
     setprop vendor.powerhal.init 1
 
 service qrtr-lookup /vendor/bin/qrtr-lookup
@@ -377,3 +378,9 @@ service thermal-engine /vendor/bin/thermal-engine-v2
     socket thermal-recv-client stream 0660 system oem_2907
     socket thermal-recv-passive-client stream 0660 system oem_2907
     socket thermal-send-rule stream 0660 system oem_2907
+
+service vendor.keymint-strongbox /vendor/bin/hw/android.hardware.security.keymint3-service.strongbox.nxp
+    override
+    class early_hal
+    user vendor_nxp_strongbox
+    capabilities WAKE_ALARM

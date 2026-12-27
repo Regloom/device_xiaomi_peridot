@@ -74,3 +74,6 @@ add_hwservice(hal_camera_server, vendor_hal_camerapostproc_xiaomi_hwservice)
 allow hal_camera_client vendor_hal_cameraperf_hwservice:hwservice_manager find;
 allow hal_camera_client vendor_hal_camerapostproc_xiaomi_hwservice:hwservice_manager find;
 allow hal_camera_default vendor_soc_id_prop:file { read open map };
+
+type vendor_camera_synthetic_service, hal_service_type, service_manager_type;
+add_service(hal_camera_server, vendor_camera_synthetic_service)
