@@ -39,6 +39,11 @@ allow hal_power_default touchfeature_device:chr_file { ioctl open read write };
 # Capability rules
 allow hal_power_default self:capability { sys_admin sys_nice };
 
+# Set scheduling info for ADPF clients
+allow hal_power_default surfaceflinger:process setsched;
+allow hal_power_default hal_graphics_composer_default:process setsched;
+allow hal_power_default system_server:process setsched;
+
 # Do not audit dac_override capability
 dontaudit hal_power_default self:capability dac_override;
 
