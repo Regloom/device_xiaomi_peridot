@@ -378,9 +378,3 @@ service thermal-engine /vendor/bin/thermal-engine-v2
     socket thermal-recv-client stream 0660 system oem_2907
     socket thermal-recv-passive-client stream 0660 system oem_2907
     socket thermal-send-rule stream 0660 system oem_2907
-
-service vendor.keymint-strongbox /vendor/bin/hw/android.hardware.security.keymint3-service.strongbox.nxp
-    override
-    class early_hal
-    user vendor_nxp_strongbox
-    capabilities WAKE_ALARM
